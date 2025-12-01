@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project 6 || Github Search</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="header__title">Github User Search Application</h1>
+      <p>You can search for anyone's GitHub profile</p>
+    </header>
+    <main class="main">
+      <section class="search">
+        <form class="search__form" id="searchForm">
+          <input
+            type="text"
+            class="search__input"
+            id="usernameInput"
+            placeholder="Enter GitHub username"
+            autocomplete="off"
+            required
+          />
+          <button type="submit" class="search__btn">Search</button>
+        </form>
+        <p class="error hidden" id="error">No profile with this username</p>
+      </section>
+      <section class="result hidden" id="result">
+        <img src="" alt="Profile Picture" class="result__img" id="resultImg" />
+        <h2 class="result-name" id="resultName"></h2>
+        <p class="result-username" id="resultUsername"></p>
+        <p class="result-bio" id="resultBio"></p>
+        <p class="result-location">
+          <i>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-geo-alt-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"
+              />
+            </svg>
+            <span id="resultLocationSpan"></span>
+          </i>
+        </p>
+
+        <p class="result-date">Joined: <span id="resultDate"></span></p>
+
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="result__link"
+          id="resultLink"
+        >
+          View Profile
+        </a>
+        <div class="statistics">
+          <p class="repos">Repos <br /><span id="reposSpan"></span></p>
+          <p class="followings">
+            Followings <br /><span id="followingsSpan"></span>
+          </p>
+          <p class="followers">
+            Followers <br /><span id="followersSpan"></span>
+          </p>
+        </div>
+      </section>
+      <section class="latest-repos hidden" id="latestRepos">
+        <h2 class="latest-repos__title">Latest Repositories</h2>
+        <p class="loading" id="loading">Loading...</p>
+        <ul class="latest-repos__list" id="latestReposList"></ul>
+      </section>
+    </main>
+    <script src="scripts.js"></script>
+  </body>
+</html>
